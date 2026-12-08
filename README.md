@@ -6,6 +6,9 @@
 
 Entry for the make.fun bounty `u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94`. `main.py` (Python 3) writes tomorrow's BTC call with catalyst and invalidation to `/output/entry.txt`.
 
+The call commits to a direction, names the pre-FOMC short-covering catalyst,
+and states an exact invalidation level an hourly close can settle.
+
 ## License
 
 MIT — see `LICENSE`.
